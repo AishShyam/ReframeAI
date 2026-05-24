@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Reframe</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='styles.css')}}"/>
+    </head>
+    <body>
+        <main class="container">
+            <section class="card">
+                <h1>ReframeAI</h1>
+
+                <form method="POST">
+                    <textarea name="thought" row="10" cols="10"></textarea>
+                    <br><br>
+
+                    <button type="submit">
+                        Analyse Thought
+                    </button>
+
+                </form>
+            </section>
+
+            {% if thought %}
+            <section class="card">
+                <h2>Your thought:</h2>
+                <p>{{ thought }}</p>
+            </section>
+            {% endif %}
+
+            {% if result %}
+            <section class="card">
+                <h2>Result:</h2>
+                <p>
+                    <strong>Distortions:</strong>
+                    {{ result.distortions }}
+                </p>
+
+                <p>
+                    <strong>Severity:</strong>
+                    {{ result.severity }}
+                </p>
+
+                <p>
+                    <strong>Explanation:</strong>
+                    {{ result.explanation }}
+                </p>
+
+                <p>
+                    <strong>Reframe:</strong>
+                    {{ result.reframe }}
+                </p>
+            </section>
+            {% endif %}
+        </main>
+    </body>
+</html>
