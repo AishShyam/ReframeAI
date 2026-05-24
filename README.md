@@ -1,6 +1,6 @@
 # ReframeAI
 
-CBT-inspired reflection app that analyses user thoughts for possible cognitive distortions and suggests a healthier reframe.
+CBT-inspired reflection app that analyses user thoughts for possible cognitive distortions and suggests a healthier reframe. Although I dont condone using AI in place of therapy, it seemed harmless in this case where some of us just need some help reframing our thoughts
 
 ## Tech Stack
 
